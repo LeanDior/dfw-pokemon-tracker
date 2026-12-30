@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-30T15:28:00Z",
+  "note": "Sample template — replace with real output from poll_stock.py",
+  "stores": [
+    {
+      "store_id": "bb-hulen",
+      "status": "sold_out",
+      "qty": 0,
+      "product_type": "ETB",
+      "set_name": "30th Celebration",
+      "note": "Sample status — run poll_stock.py or update manually",
+      "updated_at": "2026-12-30T15:28:00Z"
+    },
+    {
+      "store_id": "tgt-cityview",
+      "status": "unknown",
+      "qty": null,
+      "product_type": "ETB",
+      "set_name": "30th Celebration",
+      "note": "Awaiting live product URL in watchlist.json",
+      "updated_at": "2026-12-30T15:28:00Z"
+    },
+    {
+      "store_id": "wm-randol",
+      "status": "unknown",
+      "qty": null,
+      "product_type": "ETB",
+      "set_name": "Mega Evolution: Delta Reign",
+      "note": "Awaiting live product URL in watchlist.json",
+      "updated_at": "2026-12-30T15:28:00Z"
+    }
+  ]
+}

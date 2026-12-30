@@ -1,0 +1,115 @@
+{
+  "stores": [
+    {
+      "store_id": "bb-hulen",
+      "retailer": "Best Buy",
+      "name": "Best Buy \u2014 Hulen (#176)",
+      "product_type": "ETB",
+      "set_name": "30th Celebration",
+      "url": "https://www.bestbuy.com/site/pokemon/pokemon-trading-cards/pcmcat1741200145801.c?id=pcmcat1741200145801"
+    },
+    {
+      "store_id": "bb-arlington",
+      "retailer": "Best Buy",
+      "name": "Best Buy \u2014 Arlington (#57)",
+      "product_type": "Booster Bundle",
+      "set_name": "30th Celebration",
+      "url": "https://stores.bestbuy.com/tx/arlington/1730-pleasant-pl-57.html"
+    },
+    {
+      "store_id": "bb-heritage",
+      "retailer": "Best Buy",
+      "name": "Best Buy \u2014 Heritage Trace (#1494)",
+      "product_type": "ETB",
+      "set_name": "Mega Evolution: Delta Reign",
+      "url": "https://stores.bestbuy.com/tx/fort-worth.html"
+    },
+    {
+      "store_id": "bb-lakeworth",
+      "retailer": "Best Buy",
+      "name": "Best Buy \u2014 Lake Worth (#1027)",
+      "product_type": "Booster Bundle",
+      "set_name": "Mega Evolution: Delta Reign",
+      "url": "https://stores.bestbuy.com/tx/fort-worth.html"
+    },
+    {
+      "store_id": "tgt-cityview",
+      "retailer": "Target",
+      "name": "Target \u2014 Cityview (#1770)",
+      "product_type": "ETB",
+      "set_name": "30th Celebration",
+      "url": "https://www.target.com/sl/cityview/1770"
+    },
+    {
+      "store_id": "tgt-arlington-south",
+      "retailer": "Target",
+      "name": "Target \u2014 Arlington South (#1339)",
+      "product_type": "Booster Bundle",
+      "set_name": "30th Celebration",
+      "url": "https://www.target.com/sl/arlington-south/1339"
+    },
+    {
+      "store_id": "tgt-carroll",
+      "retailer": "Target",
+      "name": "Target \u2014 Carroll St (Montgomery Plaza)",
+      "product_type": "ETB",
+      "set_name": "Mega Evolution: Delta Reign",
+      "url": "https://www.target.com/store-locator/find-stores/76107"
+    },
+    {
+      "store_id": "tgt-tehama",
+      "retailer": "Target",
+      "name": "Target \u2014 Fort Worth (#2754)",
+      "product_type": "Booster Bundle",
+      "set_name": "Mega Evolution: Delta Reign",
+      "url": "https://www.target.com/sl/fort-worth/2754"
+    },
+    {
+      "store_id": "wm-oakmont",
+      "retailer": "Walmart",
+      "name": "Walmart \u2014 Oakmont Blvd Supercenter",
+      "product_type": "ETB",
+      "set_name": "30th Celebration",
+      "url": "https://www.walmart.com/store-directory/tx/fort%20worth"
+    },
+    {
+      "store_id": "wm-anderson",
+      "retailer": "Walmart",
+      "name": "Walmart \u2014 Anderson Blvd (#1455)",
+      "product_type": "Booster Bundle",
+      "set_name": "30th Celebration",
+      "url": "https://www.walmart.com/store-directory/tx/fort%20worth"
+    },
+    {
+      "store_id": "wm-randol",
+      "retailer": "Walmart",
+      "name": "Walmart \u2014 E Randol Mill Rd (#5416)",
+      "product_type": "ETB",
+      "set_name": "Mega Evolution: Delta Reign",
+      "url": "https://www.walmart.com/store/5416-arlington-tx"
+    },
+    {
+      "store_id": "wm-cooper",
+      "retailer": "Walmart",
+      "name": "Walmart \u2014 S Cooper St Supercenter",
+      "product_type": "Booster Bundle",
+      "set_name": "Mega Evolution: Delta Reign",
+      "url": "https://www.walmart.com/store-directory/tx/arlington"
+    }
+  ],
+  "rss_feeds": [
+    "https://www.reddit.com/r/PKMNTCGDeals/new/.rss",
+    "https://www.reddit.com/r/PokemonDeals/new/.rss"
+  ],
+  "keywords": [
+    "pokemon",
+    "tcg",
+    "prismatic",
+    "delta reign",
+    "30th",
+    "ascended",
+    "destined",
+    "crown zenith",
+    "151"
+  ]
+}
